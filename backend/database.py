@@ -14,11 +14,11 @@ from sqlalchemy.orm import sessionmaker
 
 logger = logging.getLogger("carebridge.database")
 
-# Load environment configuration from .env file
-load_dotenv()
-
 # ─── Configuration ────────────────────────────────────────────────────────────
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Load environment configuration from the backend directory.
+load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 # Database configuration from environment variables or defaults
 DB_TYPE = os.getenv("DB_TYPE", "mysql").lower()
