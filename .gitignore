@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+venv/
+env/
+.venv/
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+**/carebridge_mysql.sql
+backend/uploads/*
+!backend/uploads/videos/
+backend/uploads/videos/*
+!backend/uploads/videos/default_emergency.mp4
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db

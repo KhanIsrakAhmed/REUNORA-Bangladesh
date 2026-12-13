@@ -1,0 +1,8 @@
+{
+  "name": "reunora-bangladesh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\start.ps1"
+  }
+}
